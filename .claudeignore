@@ -1,0 +1,21 @@
+# Ignore raw astrophotography data
+*.fit
+*.fits
+*.xisf
+*.tiff
+*.raw
+*.cr2
+*.cr3
+
+# Ignore processing folders
+/master/
+/calibrated/
+/registered/
+/logs/
+/workspace/
+
+# Standard dev ignores
+.env
+.git/
+node_modules/
+__pycache__/

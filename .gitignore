@@ -1,0 +1,38 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db
+
+# Environment & local logs/state
+.env
+*.log
+*.tmp
+*.part
+.starfront_sync_log.json
+nina_index.yaml
+nina_index.json
+ts_preview.json
+schedulerdb.sqlite*
+
+# Raw astrophotography data
+*.fit
+*.fits
+*.fts
+*.xisf
+*.tiff
+*.raw
+*.cr2
+*.cr3

@@ -1,0 +1,20 @@
+# Project Rules & Hardware Constraints
+
+## Environment: M2 Pro Mac (16GB RAM)
+- **Memory Management:** Prioritize memory-efficient code. Avoid loading large FITS files entirely into memory; use memory-mapping (e.g., `astropy.io.fits` with `memmap=True`) where possible.
+- **Local AI Context:** When running on local models (Ollama), keep responses concise to stay within the 8k-32k context window.
+- **Storage:** My primary data is on [INSERT YOUR EXTERNAL DRIVE PATH HERE, e.g., /Volumes/AstroData]. Do not attempt to move or copy large datasets to the internal SSD without permission.
+
+## Astrophotography Domain Standards
+- **Libraries:** Use `astropy` for coordinate conversions and FITS handling, `numpy` for array math, and `photutils` for photometry.
+- **Naming Conventions:** Use standard astronomical suffixes: `_light`, `_dark`, `_flat`, `_bias`.
+- **Coordinate Systems:** Default to J2000 unless otherwise specified.
+
+## Coding Style (Expenditure Minimization)
+- **Modularization:** Break large scripts into smaller, testable modules. This allows me to use the Free Local model for small modules and reserve the Paid API for the main "Architect" script.
+- **Dry Runs:** Before executing any terminal command that moves/deletes files, show me the command and wait for approval.
+- **Documentation:** Maintain a `CLAUDE.md` file in the root as a "Memory Bank" for project progress.
+
+## Workflow Rules
+- Always run `/compact` before switching from a Cloud model to a Local model to clear token overhead.
+- If a task requires heavy math logic, suggest switching to the "Claude-Expert" profile.
